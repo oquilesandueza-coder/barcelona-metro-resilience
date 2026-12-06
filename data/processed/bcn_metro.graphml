@@ -1,0 +1,1137 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d3" for="edge" attr.name="lines" attr.type="string" />
+  <key id="d2" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d1" for="node" attr.name="lon" attr.type="double" />
+  <key id="d0" for="node" attr.name="lat" attr.type="double" />
+  <graph edgedefault="undirected">
+    <node id="Aeroport T1">
+      <data key="d0">41.288260666666666</data>
+      <data key="d1">2.0711713333333335</data>
+    </node>
+    <node id="Aeroport T2">
+      <data key="d0">41.30385566666667</data>
+      <data key="d1">2.073082</data>
+    </node>
+    <node id="Alfons X">
+      <data key="d0">41.412377</data>
+      <data key="d1">2.166382</data>
+    </node>
+    <node id="Arc de Triomf">
+      <data key="d0">41.39198266666667</data>
+      <data key="d1">2.1803493333333335</data>
+    </node>
+    <node id="Artigues | Sant Adrià">
+      <data key="d0">41.433848</data>
+      <data key="d1">2.217772</data>
+    </node>
+    <node id="Av. Carrilet">
+      <data key="d0">41.358553</data>
+      <data key="d1">2.102632</data>
+    </node>
+    <node id="Bac de Roda">
+      <data key="d0">41.41505566666667</data>
+      <data key="d1">2.1953616666666664</data>
+    </node>
+    <node id="Badal">
+      <data key="d0">41.375581</data>
+      <data key="d1">2.127402</data>
+    </node>
+    <node id="Badalona Pompeu Fabra">
+      <data key="d0">41.449054</data>
+      <data key="d1">2.244097</data>
+    </node>
+    <node id="Barceloneta">
+      <data key="d0">41.381811</data>
+      <data key="d1">2.184787</data>
+    </node>
+    <node id="Baró de Viver">
+      <data key="d0">41.449936</data>
+      <data key="d1">2.199563</data>
+    </node>
+    <node id="Bellvitge">
+      <data key="d0">41.350975</data>
+      <data key="d1">2.110917</data>
+    </node>
+    <node id="Besòs">
+      <data key="d0">41.419901</data>
+      <data key="d1">2.210231</data>
+    </node>
+    <node id="Besòs Mar">
+      <data key="d0">41.415099</data>
+      <data key="d1">2.216082</data>
+    </node>
+    <node id="Bogatell">
+      <data key="d0">41.395107</data>
+      <data key="d1">2.192012</data>
+    </node>
+    <node id="Bon Pastor">
+      <data key="d0">41.436203</data>
+      <data key="d1">2.205294</data>
+    </node>
+    <node id="Camp de l'Arpa">
+      <data key="d0">41.41506</data>
+      <data key="d1">2.181497</data>
+    </node>
+    <node id="Can Boixeres">
+      <data key="d0">41.366571</data>
+      <data key="d1">2.091506</data>
+    </node>
+    <node id="Can Cuiàs">
+      <data key="d0">41.462413</data>
+      <data key="d1">2.173059</data>
+    </node>
+    <node id="Can Peixauet">
+      <data key="d0">41.44423066666667</data>
+      <data key="d1">2.2102896666666667</data>
+    </node>
+    <node id="Can Serra">
+      <data key="d0">41.367694</data>
+      <data key="d1">2.102758</data>
+    </node>
+    <node id="Can Tries | Gornal">
+      <data key="d0">41.360894</data>
+      <data key="d1">2.117993</data>
+    </node>
+    <node id="Can Vidalet">
+      <data key="d0">41.371279</data>
+      <data key="d1">2.099445</data>
+    </node>
+    <node id="Can Zam">
+      <data key="d0">41.456666</data>
+      <data key="d1">2.198569</data>
+    </node>
+    <node id="Casa de l'Aigua">
+      <data key="d0">41.451487</data>
+      <data key="d1">2.1854343333333333</data>
+    </node>
+    <node id="Catalunya">
+      <data key="d0">41.386711</data>
+      <data key="d1">2.169726333333333</data>
+    </node>
+    <node id="Ciutadella | Vila Olímpica">
+      <data key="d0">41.386687</data>
+      <data key="d1">2.192991</data>
+    </node>
+    <node id="Ciutat Meridiana">
+      <data key="d0">41.460808</data>
+      <data key="d1">2.17465</data>
+    </node>
+    <node id="Ciutat de la Justícia">
+      <data key="d0">41.364199400000004</data>
+      <data key="d1">2.1322436</data>
+    </node>
+    <node id="Clot">
+      <data key="d0">41.410293</data>
+      <data key="d1">2.1868909999999997</data>
+    </node>
+    <node id="Collblanc">
+      <data key="d0">41.375951666666666</data>
+      <data key="d1">2.1186629999999997</data>
+    </node>
+    <node id="Congrés">
+      <data key="d0">41.42344</data>
+      <data key="d1">2.181186</data>
+    </node>
+    <node id="Cornellà Centre">
+      <data key="d0">41.35729</data>
+      <data key="d1">2.070428</data>
+    </node>
+    <node id="Cèntric">
+      <data key="d0">41.321924749999994</data>
+      <data key="d1">2.093487</data>
+    </node>
+    <node id="Diagonal">
+      <data key="d0">41.39540366666667</data>
+      <data key="d1">2.1596413333333335</data>
+    </node>
+    <node id="Drassanes">
+      <data key="d0">41.37655433333333</data>
+      <data key="d1">2.175629</data>
+    </node>
+    <node id="Ecoparc">
+      <data key="d0">41.33020200000001</data>
+      <data key="d1">2.1370810000000002</data>
+    </node>
+    <node id="El Carmel">
+      <data key="d0">41.42445</data>
+      <data key="d1">2.155099</data>
+    </node>
+    <node id="El Coll | La Teixonera">
+      <data key="d0">41.421997</data>
+      <data key="d1">2.148348</data>
+    </node>
+    <node id="El Maresme | Fòrum">
+      <data key="d0">41.41178</data>
+      <data key="d1">2.216692</data>
+    </node>
+    <node id="El Prat Estació">
+      <data key="d0">41.331993</data>
+      <data key="d1">2.089927</data>
+    </node>
+    <node id="Encants">
+      <data key="d0">41.407236</data>
+      <data key="d1">2.1827</data>
+    </node>
+    <node id="Entença">
+      <data key="d0">41.384352</data>
+      <data key="d1">2.1454286666666667</data>
+    </node>
+    <node id="Ernest Lluch">
+      <data key="d0">41.375898</data>
+      <data key="d1">2.112027</data>
+    </node>
+    <node id="Església Major">
+      <data key="d0">41.454797</data>
+      <data key="d1">2.212177</data>
+    </node>
+    <node id="Espanya">
+      <data key="d0">41.375181999999995</data>
+      <data key="d1">2.150830666666667</data>
+    </node>
+    <node id="Europa | Fira">
+      <data key="d0">41.35756</data>
+      <data key="d1">2.125924</data>
+    </node>
+    <node id="Fabra i Puig">
+      <data key="d0">41.429823</data>
+      <data key="d1">2.1812495</data>
+    </node>
+    <node id="Fira">
+      <data key="d0">41.351988</data>
+      <data key="d1">2.130452</data>
+    </node>
+    <node id="Florida">
+      <data key="d0">41.368316</data>
+      <data key="d1">2.110027</data>
+    </node>
+    <node id="Foc">
+      <data key="d0">41.356161</data>
+      <data key="d1">2.141804</data>
+    </node>
+    <node id="Fondo">
+      <data key="d0">41.45177833333333</data>
+      <data key="d1">2.2184683333333335</data>
+    </node>
+    <node id="Foneria">
+      <data key="d0">41.361099</data>
+      <data key="d1">2.138229</data>
+    </node>
+    <node id="Fontana">
+      <data key="d0">41.402009</data>
+      <data key="d1">2.153022</data>
+    </node>
+    <node id="Gavarra">
+      <data key="d0">41.357993</data>
+      <data key="d1">2.079269</data>
+    </node>
+    <node id="Girona">
+      <data key="d0">41.3957975</data>
+      <data key="d1">2.1698035</data>
+    </node>
+    <node id="Glòries">
+      <data key="d0">41.402277</data>
+      <data key="d1">2.187537</data>
+    </node>
+    <node id="Gorg">
+      <data key="d0">41.44037433333333</data>
+      <data key="d1">2.2337416666666665</data>
+    </node>
+    <node id="Guinardó | Hospital de Sant Pau">
+      <data key="d0">41.415962</data>
+      <data key="d1">2.173989</data>
+    </node>
+    <node id="Horta">
+      <data key="d0">41.429692</data>
+      <data key="d1">2.159974</data>
+    </node>
+    <node id="Hospital Clínic">
+      <data key="d0">41.388608</data>
+      <data key="d1">2.151081</data>
+    </node>
+    <node id="Hospital de Bellvitge">
+      <data key="d0">41.344174</data>
+      <data key="d1">2.106557</data>
+    </node>
+    <node id="Hostafrancs">
+      <data key="d0">41.37519666666666</data>
+      <data key="d1">2.1436113333333333</data>
+    </node>
+    <node id="Jaume I">
+      <data key="d0">41.384126</data>
+      <data key="d1">2.178531</data>
+    </node>
+    <node id="Joanic">
+      <data key="d0">41.406427</data>
+      <data key="d1">2.163225</data>
+    </node>
+    <node id="La Pau">
+      <data key="d0">41.42391466666667</data>
+      <data key="d1">2.20547</data>
+    </node>
+    <node id="La Sagrera">
+      <data key="d0">41.42116325</data>
+      <data key="d1">2.18675075</data>
+    </node>
+    <node id="La Salut">
+      <data key="d0">41.442817</data>
+      <data key="d1">2.224737</data>
+    </node>
+    <node id="Les Corts">
+      <data key="d0">41.38412</data>
+      <data key="d1">2.130871</data>
+    </node>
+    <node id="Les Moreres">
+      <data key="d0">41.329119</data>
+      <data key="d1">2.103073</data>
+    </node>
+    <node id="Lesseps">
+      <data key="d0">41.405738</data>
+      <data key="d1">2.150407</data>
+    </node>
+    <node id="Liceu">
+      <data key="d0">41.381445</data>
+      <data key="d1">2.17303</data>
+    </node>
+    <node id="Llacuna">
+      <data key="d0">41.399425</data>
+      <data key="d1">2.197712</data>
+    </node>
+    <node id="Llefià">
+      <data key="d0">41.44136</data>
+      <data key="d1">2.216906</data>
+    </node>
+    <node id="Llucmajor">
+      <data key="d0">41.436985</data>
+      <data key="d1">2.173343</data>
+    </node>
+    <node id="Maragall">
+      <data key="d0">41.423751</data>
+      <data key="d1">2.1770929999999997</data>
+    </node>
+    <node id="Maria Cristina">
+      <data key="d0">41.387816</data>
+      <data key="d1">2.125791</data>
+    </node>
+    <node id="Marina">
+      <data key="d0">41.39659866666667</data>
+      <data key="d1">2.1836816666666667</data>
+    </node>
+    <node id="Mas Blau">
+      <data key="d0">41.312871</data>
+      <data key="d1">2.073</data>
+    </node>
+    <node id="Mercabarna">
+      <data key="d0">41.33271466666667</data>
+      <data key="d1">2.1126843333333336</data>
+    </node>
+    <node id="Mercat Nou">
+      <data key="d0">41.373003</data>
+      <data key="d1">2.133536</data>
+    </node>
+    <node id="Monumental">
+      <data key="d0">41.400524</data>
+      <data key="d1">2.179462</data>
+    </node>
+    <node id="Navas">
+      <data key="d0">41.416187</data>
+      <data key="d1">2.187057</data>
+    </node>
+    <node id="Onze de Setembre">
+      <data key="d0">41.42965566666666</data>
+      <data key="d1">2.1934763333333334</data>
+    </node>
+    <node id="Palau Reial">
+      <data key="d0">41.38584625</data>
+      <data key="d1">2.11778725</data>
+    </node>
+    <node id="Paral·lel">
+      <data key="d0">41.3743975</data>
+      <data key="d1">2.16898525</data>
+    </node>
+    <node id="Parc Logístic">
+      <data key="d0">41.341664</data>
+      <data key="d1">2.127401</data>
+    </node>
+    <node id="Parc Nou">
+      <data key="d0">41.316515</data>
+      <data key="d1">2.0889626666666667</data>
+    </node>
+    <node id="Passeig de Gràcia">
+      <data key="d0">41.389838</data>
+      <data key="d1">2.1677854</data>
+    </node>
+    <node id="Penitents">
+      <data key="d0">41.418279</data>
+      <data key="d1">2.140972</data>
+    </node>
+    <node id="Pep Ventura">
+      <data key="d0">41.443905</data>
+      <data key="d1">2.237959</data>
+    </node>
+    <node id="Plaça de Sants">
+      <data key="d0">41.37552075</data>
+      <data key="d1">2.1366345</data>
+    </node>
+    <node id="Plaça del Centre">
+      <data key="d0">41.381922</data>
+      <data key="d1">2.135884</data>
+    </node>
+    <node id="Poble Sec">
+      <data key="d0">41.373839333333336</data>
+      <data key="d1">2.1603213333333335</data>
+    </node>
+    <node id="Poblenou">
+      <data key="d0">41.403716</data>
+      <data key="d1">2.203371</data>
+    </node>
+    <node id="Port Comercial | La Factoria">
+      <data key="d0">41.335983</data>
+      <data key="d1">2.140657</data>
+    </node>
+    <node id="Provençana">
+      <data key="d0">41.361354</data>
+      <data key="d1">2.1241</data>
+    </node>
+    <node id="Pubilla Cases">
+      <data key="d0">41.373838</data>
+      <data key="d1">2.107209</data>
+    </node>
+    <node id="Rambla Just Oliveras">
+      <data key="d0">41.36390133333333</data>
+      <data key="d1">2.099838666666667</data>
+    </node>
+    <node id="Rocafort">
+      <data key="d0">41.38114266666667</data>
+      <data key="d1">2.151745</data>
+    </node>
+    <node id="Sagrada Família">
+      <data key="d0">41.403935</data>
+      <data key="d1">2.17461</data>
+    </node>
+    <node id="Sant Andreu">
+      <data key="d0">41.4366</data>
+      <data key="d1">2.191187</data>
+    </node>
+    <node id="Sant Antoni">
+      <data key="d0">41.379833</data>
+      <data key="d1">2.163241</data>
+    </node>
+    <node id="Sant Ildefons">
+      <data key="d0">41.363381</data>
+      <data key="d1">2.084393</data>
+    </node>
+    <node id="Sant Martí">
+      <data key="d0">41.419064</data>
+      <data key="d1">2.200724</data>
+    </node>
+    <node id="Sant Pau | Dos de Maig">
+      <data key="d0">41.410753</data>
+      <data key="d1">2.176016</data>
+    </node>
+    <node id="Sant Roc">
+      <data key="d0">41.435831</data>
+      <data key="d1">2.228606</data>
+    </node>
+    <node id="Santa Coloma">
+      <data key="d0">41.451067</data>
+      <data key="d1">2.207969</data>
+    </node>
+    <node id="Santa Eulàlia">
+      <data key="d0">41.368816</data>
+      <data key="d1">2.128617</data>
+    </node>
+    <node id="Santa Rosa">
+      <data key="d0">41.44685</data>
+      <data key="d1">2.215809</data>
+    </node>
+    <node id="Sants Estació">
+      <data key="d0">41.38105033333333</data>
+      <data key="d1">2.1407939999999996</data>
+    </node>
+    <node id="Selva de Mar">
+      <data key="d0">41.408072</data>
+      <data key="d1">2.209270333333333</data>
+    </node>
+    <node id="Singuerlín">
+      <data key="d0">41.459413</data>
+      <data key="d1">2.205429</data>
+    </node>
+    <node id="Tarragona">
+      <data key="d0">41.37763975</data>
+      <data key="d1">2.146411</data>
+    </node>
+    <node id="Tetuan">
+      <data key="d0">41.394887</data>
+      <data key="d1">2.175559</data>
+    </node>
+    <node id="Torras i Bages">
+      <data key="d0">41.443225</data>
+      <data key="d1">2.190671</data>
+    </node>
+    <node id="Torrassa">
+      <data key="d0">41.391493000000004</data>
+      <data key="d1">2.159776</data>
+    </node>
+    <node id="Torre Baró | Vallbona">
+      <data key="d0">41.459196</data>
+      <data key="d1">2.179884</data>
+    </node>
+    <node id="Trinitat Nova">
+      <data key="d0">41.449514</data>
+      <data key="d1">2.1834569999999998</data>
+    </node>
+    <node id="Trinitat Vella">
+      <data key="d0">41.448956</data>
+      <data key="d1">2.193837</data>
+    </node>
+    <node id="Universitat">
+      <data key="d0">41.385117</data>
+      <data key="d1">2.1640366666666666</data>
+    </node>
+    <node id="Urgell">
+      <data key="d0">41.38132033333333</data>
+      <data key="d1">2.1602663333333334</data>
+    </node>
+    <node id="Urquinaona">
+      <data key="d0">41.388945750000005</data>
+      <data key="d1">2.17378525</data>
+    </node>
+    <node id="Vall d'Hebron">
+      <data key="d0">41.425186333333336</data>
+      <data key="d1">2.142495333333333</data>
+    </node>
+    <node id="Vallcarca">
+      <data key="d0">41.4125095</data>
+      <data key="d1">2.14432025</data>
+    </node>
+    <node id="Verdaguer">
+      <data key="d0">41.399893999999996</data>
+      <data key="d1">2.1677363333333335</data>
+    </node>
+    <node id="Verneda">
+      <data key="d0">41.430004</data>
+      <data key="d1">2.209883</data>
+    </node>
+    <node id="Via Júlia">
+      <data key="d0">41.44373</data>
+      <data key="d1">2.17855</data>
+    </node>
+    <node id="Vilapicina">
+      <data key="d0">41.430465</data>
+      <data key="d1">2.167619</data>
+    </node>
+    <node id="Virrei Amat">
+      <data key="d0">41.429703</data>
+      <data key="d1">2.174913</data>
+    </node>
+    <node id="ZAL | Riu Vell">
+      <data key="d0">41.323706</data>
+      <data key="d1">2.133095</data>
+    </node>
+    <node id="Zona Franca">
+      <data key="d0">41.342976</data>
+      <data key="d1">2.144964</data>
+    </node>
+    <node id="Zona Universitària">
+      <data key="d0">41.38386633333334</data>
+      <data key="d1">2.1114736666666665</data>
+    </node>
+    <edge source="Aeroport T1" target="Aeroport T2">
+      <data key="d2">243.5</data>
+      <data key="d3">L9S</data>
+    </edge>
+    <edge source="Aeroport T2" target="Mas Blau">
+      <data key="d2">83.5</data>
+      <data key="d3">L9S</data>
+    </edge>
+    <edge source="Alfons X" target="Joanic">
+      <data key="d2">81.5</data>
+      <data key="d3">L4</data>
+    </edge>
+    <edge source="Alfons X" target="Guinardó | Hospital de Sant Pau">
+      <data key="d2">92.5</data>
+      <data key="d3">L4</data>
+    </edge>
+    <edge source="Arc de Triomf" target="Urquinaona">
+      <data key="d2">68.0</data>
+      <data key="d3">L1</data>
+    </edge>
+    <edge source="Arc de Triomf" target="Marina">
+      <data key="d2">56.0</data>
+      <data key="d3">L1</data>
+    </edge>
+    <edge source="Artigues | Sant Adrià" target="Sant Roc">
+      <data key="d2">108.5</data>
+      <data key="d3">L2</data>
+    </edge>
+    <edge source="Artigues | Sant Adrià" target="Verneda">
+      <data key="d2">95.0</data>
+      <data key="d3">L2</data>
+    </edge>
+    <edge source="Av. Carrilet" target="Bellvitge">
+      <data key="d2">99.5</data>
+      <data key="d3">L1</data>
+    </edge>
+    <edge source="Av. Carrilet" target="Rambla Just Oliveras">
+      <data key="d2">68.0</data>
+      <data key="d3">L1</data>
+    </edge>
+    <edge source="Bac de Roda" target="Sant Martí">
+      <data key="d2">61.5</data>
+      <data key="d3">L2</data>
+    </edge>
+    <edge source="Bac de Roda" target="Clot">
+      <data key="d2">90.0</data>
+      <data key="d3">L2</data>
+    </edge>
+    <edge source="Badal" target="Plaça de Sants">
+      <data key="d2">67.0</data>
+      <data key="d3">L5</data>
+    </edge>
+    <edge source="Badal" target="Collblanc">
+      <data key="d2">68.0</data>
+      <data key="d3">L5</data>
+    </edge>
+    <edge source="Badalona Pompeu Fabra" target="Pep Ventura">
+      <data key="d2">94.5</data>
+      <data key="d3">L2</data>
+    </edge>
+    <edge source="Barceloneta" target="Ciutadella | Vila Olímpica">
+      <data key="d2">85.0</data>
+      <data key="d3">L4</data>
+    </edge>
+    <edge source="Barceloneta" target="Jaume I">
+      <data key="d2">81.0</data>
+      <data key="d3">L4</data>
+    </edge>
+    <edge source="Baró de Viver" target="Trinitat Vella">
+      <data key="d2">68.0</data>
+      <data key="d3">L1</data>
+    </edge>
+    <edge source="Baró de Viver" target="Santa Coloma">
+      <data key="d2">80.0</data>
+      <data key="d3">L1</data>
+    </edge>
+    <edge source="Bellvitge" target="Hospital de Bellvitge">
+      <data key="d2">88.5</data>
+      <data key="d3">L1</data>
+    </edge>
+    <edge source="Besòs" target="La Pau">
+      <data key="d2">93.0</data>
+      <data key="d3">L4</data>
+    </edge>
+    <edge source="Besòs" target="Besòs Mar">
+      <data key="d2">71.0</data>
+      <data key="d3">L4</data>
+    </edge>
+    <edge source="Besòs Mar" target="El Maresme | Fòrum">
+      <data key="d2">60.0</data>
+      <data key="d3">L4</data>
+    </edge>
+    <edge source="Bogatell" target="Llacuna">
+      <data key="d2">70.5</data>
+      <data key="d3">L4</data>
+    </edge>
+    <edge source="Bogatell" target="Ciutadella | Vila Olímpica">
+      <data key="d2">128.0</data>
+      <data key="d3">L4</data>
+    </edge>
+    <edge source="Bon Pastor" target="Llefià">
+      <data key="d2">105.5</data>
+      <data key="d3">L10N</data>
+    </edge>
+    <edge source="Bon Pastor" target="Onze de Setembre">
+      <data key="d2">123.625</data>
+      <data key="d3">L10N,L9N</data>
+    </edge>
+    <edge source="Bon Pastor" target="Can Peixauet">
+      <data key="d2">104.0</data>
+      <data key="d3">L9N</data>
+    </edge>
+    <edge source="Camp de l'Arpa" target="La Sagrera">
+      <data key="d2">97.0</data>
+      <data key="d3">L5</data>
+    </edge>
+    <edge source="Camp de l'Arpa" target="Sant Pau | Dos de Maig">
+      <data key="d2">66.0</data>
+      <data key="d3">L5</data>
+    </edge>
+    <edge source="Can Boixeres" target="Can Vidalet">
+      <data key="d2">84.0</data>
+      <data key="d3">L5</data>
+    </edge>
+    <edge source="Can Boixeres" target="Sant Ildefons">
+      <data key="d2">74.0</data>
+      <data key="d3">L5</data>
+    </edge>
+    <edge source="Can Cuiàs" target="Ciutat Meridiana">
+      <data key="d2">43.5</data>
+      <data key="d3">L11</data>
+    </edge>
+    <edge source="Can Peixauet" target="Santa Rosa">
+      <data key="d2">68.0</data>
+      <data key="d3">L9N</data>
+    </edge>
+    <edge source="Can Serra" target="Rambla Just Oliveras">
+      <data key="d2">61.5</data>
+      <data key="d3">L1</data>
+    </edge>
+    <edge source="Can Serra" target="Florida">
+      <data key="d2">63.5</data>
+      <data key="d3">L1</data>
+    </edge>
+    <edge source="Can Tries | Gornal" target="Provençana">
+      <data key="d2">58.5</data>
+      <data key="d3">L10S</data>
+    </edge>
+    <edge source="Can Tries | Gornal" target="Torrassa">
+      <data key="d2">87.25</data>
+      <data key="d3">L10S,L9S</data>
+    </edge>
+    <edge source="Can Tries | Gornal" target="Europa | Fira">
+      <data key="d2">73.0</data>
+      <data key="d3">L9S</data>
+    </edge>
+    <edge source="Can Vidalet" target="Pubilla Cases">
+      <data key="d2">80.0</data>
+      <data key="d3">L5</data>
+    </edge>
+    <edge source="Can Zam" target="Singuerlín">
+      <data key="d2">101.5</data>
+      <data key="d3">L9N</data>
+    </edge>
+    <edge source="Casa de l'Aigua" target="Torre Baró | Vallbona">
+      <data key="d2">108.5</data>
+      <data key="d3">L11</data>
+    </edge>
+    <edge source="Casa de l'Aigua" target="Trinitat Nova">
+      <data key="d2">50.5</data>
+      <data key="d3">L11</data>
+    </edge>
+    <edge source="Catalunya" target="Universitat">
+      <data key="d2">55.0</data>
+      <data key="d3">L1</data>
+    </edge>
+    <edge source="Catalunya" target="Urquinaona">
+      <data key="d2">58.0</data>
+      <data key="d3">L1</data>
+    </edge>
+    <edge source="Catalunya" target="Passeig de Gràcia">
+      <data key="d2">82.5</data>
+      <data key="d3">L3</data>
+    </edge>
+    <edge source="Catalunya" target="Liceu">
+      <data key="d2">79.0</data>
+      <data key="d3">L3</data>
+    </edge>
+    <edge source="Ciutat Meridiana" target="Torre Baró | Vallbona">
+      <data key="d2">64.5</data>
+      <data key="d3">L11</data>
+    </edge>
+    <edge source="Ciutat de la Justícia" target="Foneria">
+      <data key="d2">63.5</data>
+      <data key="d3">L10S</data>
+    </edge>
+    <edge source="Ciutat de la Justícia" target="Provençana">
+      <data key="d2">70.5</data>
+      <data key="d3">L10S</data>
+    </edge>
+    <edge source="Clot" target="Glòries">
+      <data key="d2">82.0</data>
+      <data key="d3">L1</data>
+    </edge>
+    <edge source="Clot" target="Navas">
+      <data key="d2">68.0</data>
+      <data key="d3">L1</data>
+    </edge>
+    <edge source="Clot" target="Encants">
+      <data key="d2">57.0</data>
+      <data key="d3">L2</data>
+    </edge>
+    <edge source="Collblanc" target="Torrassa">
+      <data key="d2">108.5</data>
+      <data key="d3">L10S,L9S</data>
+    </edge>
+    <edge source="Collblanc" target="Ernest Lluch">
+      <data key="d2">45.0</data>
+      <data key="d3">L5</data>
+    </edge>
+    <edge source="Collblanc" target="Zona Universitària">
+      <data key="d2">97.5</data>
+      <data key="d3">L9S</data>
+    </edge>
+    <edge source="Congrés" target="Maragall">
+      <data key="d2">56.0</data>
+      <data key="d3">L5</data>
+    </edge>
+    <edge source="Congrés" target="La Sagrera">
+      <data key="d2">95.0</data>
+      <data key="d3">L5</data>
+    </edge>
+    <edge source="Cornellà Centre" target="Gavarra">
+      <data key="d2">82.0</data>
+      <data key="d3">L5</data>
+    </edge>
+    <edge source="Cèntric" target="Parc Nou">
+      <data key="d2">85.5</data>
+      <data key="d3">L9S</data>
+    </edge>
+    <edge source="Cèntric" target="El Prat Estació">
+      <data key="d2">91.5</data>
+      <data key="d3">L9S</data>
+    </edge>
+    <edge source="Diagonal" target="Fontana">
+      <data key="d2">101.0</data>
+      <data key="d3">L3</data>
+    </edge>
+    <edge source="Diagonal" target="Passeig de Gràcia">
+      <data key="d2">77.0</data>
+      <data key="d3">L3</data>
+    </edge>
+    <edge source="Diagonal" target="Verdaguer">
+      <data key="d2">81.0</data>
+      <data key="d3">L5</data>
+    </edge>
+    <edge source="Diagonal" target="Hospital Clínic">
+      <data key="d2">82.0</data>
+      <data key="d3">L5</data>
+    </edge>
+    <edge source="Drassanes" target="Liceu">
+      <data key="d2">75.5</data>
+      <data key="d3">L3</data>
+    </edge>
+    <edge source="Drassanes" target="Paral·lel">
+      <data key="d2">78.5</data>
+      <data key="d3">L3</data>
+    </edge>
+    <edge source="Ecoparc" target="ZAL | Riu Vell">
+      <data key="d2">104.0</data>
+      <data key="d3">L10S</data>
+    </edge>
+    <edge source="Ecoparc" target="Port Comercial | La Factoria">
+      <data key="d2">80.0</data>
+      <data key="d3">L10S</data>
+    </edge>
+    <edge source="El Carmel" target="El Coll | La Teixonera">
+      <data key="d2">83.5</data>
+      <data key="d3">L5</data>
+    </edge>
+    <edge source="El Carmel" target="Horta">
+      <data key="d2">81.5</data>
+      <data key="d3">L5</data>
+    </edge>
+    <edge source="El Coll | La Teixonera" target="Vall d'Hebron">
+      <data key="d2">85.0</data>
+      <data key="d3">L5</data>
+    </edge>
+    <edge source="El Maresme | Fòrum" target="Selva de Mar">
+      <data key="d2">57.0</data>
+      <data key="d3">L4</data>
+    </edge>
+    <edge source="El Prat Estació" target="Les Moreres">
+      <data key="d2">154.5</data>
+      <data key="d3">L9S</data>
+    </edge>
+    <edge source="Encants" target="Sagrada Família">
+      <data key="d2">121.5</data>
+      <data key="d3">L2</data>
+    </edge>
+    <edge source="Entença" target="Hospital Clínic">
+      <data key="d2">68.0</data>
+      <data key="d3">L5</data>
+    </edge>
+    <edge source="Entença" target="Sants Estació">
+      <data key="d2">74.0</data>
+      <data key="d3">L5</data>
+    </edge>
+    <edge source="Ernest Lluch" target="Pubilla Cases">
+      <data key="d2">84.0</data>
+      <data key="d3">L5</data>
+    </edge>
+    <edge source="Església Major" target="Singuerlín">
+      <data key="d2">74.0</data>
+      <data key="d3">L9N</data>
+    </edge>
+    <edge source="Església Major" target="Fondo">
+      <data key="d2">70.5</data>
+      <data key="d3">L9N</data>
+    </edge>
+    <edge source="Espanya" target="Hostafrancs">
+      <data key="d2">58.0</data>
+      <data key="d3">L1</data>
+    </edge>
+    <edge source="Espanya" target="Rocafort">
+      <data key="d2">62.0</data>
+      <data key="d3">L1</data>
+    </edge>
+    <edge source="Espanya" target="Poble Sec">
+      <data key="d2">76.5</data>
+      <data key="d3">L3</data>
+    </edge>
+    <edge source="Espanya" target="Tarragona">
+      <data key="d2">77.0</data>
+      <data key="d3">L3</data>
+    </edge>
+    <edge source="Europa | Fira" target="Fira">
+      <data key="d2">70.0</data>
+      <data key="d3">L9S</data>
+    </edge>
+    <edge source="Fabra i Puig" target="La Sagrera">
+      <data key="d2">90.0</data>
+      <data key="d3">L1</data>
+    </edge>
+    <edge source="Fabra i Puig" target="Sant Andreu">
+      <data key="d2">105.0</data>
+      <data key="d3">L1</data>
+    </edge>
+    <edge source="Fira" target="Parc Logístic">
+      <data key="d2">114.0</data>
+      <data key="d3">L9S</data>
+    </edge>
+    <edge source="Florida" target="Torrassa">
+      <data key="d2">60.5</data>
+      <data key="d3">L1</data>
+    </edge>
+    <edge source="Foc" target="Zona Franca">
+      <data key="d2">140.0</data>
+      <data key="d3">L10S</data>
+    </edge>
+    <edge source="Foc" target="Foneria">
+      <data key="d2">65.0</data>
+      <data key="d3">L10S</data>
+    </edge>
+    <edge source="Fondo" target="Santa Coloma">
+      <data key="d2">83.0</data>
+      <data key="d3">L1</data>
+    </edge>
+    <edge source="Fondo" target="Santa Rosa">
+      <data key="d2">84.0</data>
+      <data key="d3">L9N</data>
+    </edge>
+    <edge source="Fontana" target="Lesseps">
+      <data key="d2">67.0</data>
+      <data key="d3">L3</data>
+    </edge>
+    <edge source="Gavarra" target="Sant Ildefons">
+      <data key="d2">80.0</data>
+      <data key="d3">L5</data>
+    </edge>
+    <edge source="Girona" target="Passeig de Gràcia">
+      <data key="d2">78.0</data>
+      <data key="d3">L4</data>
+    </edge>
+    <edge source="Girona" target="Verdaguer">
+      <data key="d2">89.0</data>
+      <data key="d3">L4</data>
+    </edge>
+    <edge source="Glòries" target="Marina">
+      <data key="d2">81.0</data>
+      <data key="d3">L1</data>
+    </edge>
+    <edge source="Gorg" target="La Salut">
+      <data key="d2">104.5</data>
+      <data key="d3">L10N</data>
+    </edge>
+    <edge source="Gorg" target="Pep Ventura">
+      <data key="d2">76.0</data>
+      <data key="d3">L2</data>
+    </edge>
+    <edge source="Gorg" target="Sant Roc">
+      <data key="d2">70.0</data>
+      <data key="d3">L2</data>
+    </edge>
+    <edge source="Guinardó | Hospital de Sant Pau" target="Maragall">
+      <data key="d2">99.0</data>
+      <data key="d3">L4</data>
+    </edge>
+    <edge source="Horta" target="Vilapicina">
+      <data key="d2">76.0</data>
+      <data key="d3">L5</data>
+    </edge>
+    <edge source="Hostafrancs" target="Plaça de Sants">
+      <data key="d2">52.0</data>
+      <data key="d3">L1</data>
+    </edge>
+    <edge source="Jaume I" target="Urquinaona">
+      <data key="d2">66.0</data>
+      <data key="d3">L4</data>
+    </edge>
+    <edge source="Joanic" target="Verdaguer">
+      <data key="d2">91.0</data>
+      <data key="d3">L4</data>
+    </edge>
+    <edge source="La Pau" target="Verneda">
+      <data key="d2">96.5</data>
+      <data key="d3">L2</data>
+    </edge>
+    <edge source="La Pau" target="Sant Martí">
+      <data key="d2">72.5</data>
+      <data key="d3">L2</data>
+    </edge>
+    <edge source="La Sagrera" target="Navas">
+      <data key="d2">77.0</data>
+      <data key="d3">L1</data>
+    </edge>
+    <edge source="La Sagrera" target="Onze de Setembre">
+      <data key="d2">146.375</data>
+      <data key="d3">L10N,L9N</data>
+    </edge>
+    <edge source="La Salut" target="Llefià">
+      <data key="d2">69.5</data>
+      <data key="d3">L10N</data>
+    </edge>
+    <edge source="Les Corts" target="Plaça del Centre">
+      <data key="d2">81.0</data>
+      <data key="d3">L3</data>
+    </edge>
+    <edge source="Les Corts" target="Maria Cristina">
+      <data key="d2">81.5</data>
+      <data key="d3">L3</data>
+    </edge>
+    <edge source="Les Moreres" target="Mercabarna">
+      <data key="d2">105.0</data>
+      <data key="d3">L9S</data>
+    </edge>
+    <edge source="Lesseps" target="Vallcarca">
+      <data key="d2">110.0</data>
+      <data key="d3">L3</data>
+    </edge>
+    <edge source="Llacuna" target="Poblenou">
+      <data key="d2">74.0</data>
+      <data key="d3">L4</data>
+    </edge>
+    <edge source="Llucmajor" target="Maragall">
+      <data key="d2">177.5</data>
+      <data key="d3">L4</data>
+    </edge>
+    <edge source="Llucmajor" target="Via Júlia">
+      <data key="d2">93.5</data>
+      <data key="d3">L4</data>
+    </edge>
+    <edge source="Maragall" target="Virrei Amat">
+      <data key="d2">63.0</data>
+      <data key="d3">L5</data>
+    </edge>
+    <edge source="Maria Cristina" target="Palau Reial">
+      <data key="d2">78.5</data>
+      <data key="d3">L3</data>
+    </edge>
+    <edge source="Mas Blau" target="Parc Nou">
+      <data key="d2">123.0</data>
+      <data key="d3">L9S</data>
+    </edge>
+    <edge source="Mercabarna" target="Parc Logístic">
+      <data key="d2">123.0</data>
+      <data key="d3">L9S</data>
+    </edge>
+    <edge source="Mercat Nou" target="Santa Eulàlia">
+      <data key="d2">75.0</data>
+      <data key="d3">L1</data>
+    </edge>
+    <edge source="Mercat Nou" target="Plaça de Sants">
+      <data key="d2">59.0</data>
+      <data key="d3">L1</data>
+    </edge>
+    <edge source="Monumental" target="Sagrada Família">
+      <data key="d2">78.0</data>
+      <data key="d3">L2</data>
+    </edge>
+    <edge source="Monumental" target="Tetuan">
+      <data key="d2">99.5</data>
+      <data key="d3">L2</data>
+    </edge>
+    <edge source="Palau Reial" target="Zona Universitària">
+      <data key="d2">85.0</data>
+      <data key="d3">L3</data>
+    </edge>
+    <edge source="Paral·lel" target="Sant Antoni">
+      <data key="d2">99.5</data>
+      <data key="d3">L2</data>
+    </edge>
+    <edge source="Paral·lel" target="Poble Sec">
+      <data key="d2">78.5</data>
+      <data key="d3">L3</data>
+    </edge>
+    <edge source="Passeig de Gràcia" target="Tetuan">
+      <data key="d2">97.0</data>
+      <data key="d3">L2</data>
+    </edge>
+    <edge source="Passeig de Gràcia" target="Universitat">
+      <data key="d2">66.5</data>
+      <data key="d3">L2</data>
+    </edge>
+    <edge source="Passeig de Gràcia" target="Urquinaona">
+      <data key="d2">82.0</data>
+      <data key="d3">L4</data>
+    </edge>
+    <edge source="Penitents" target="Vall d'Hebron">
+      <data key="d2">90.0</data>
+      <data key="d3">L3</data>
+    </edge>
+    <edge source="Penitents" target="Vallcarca">
+      <data key="d2">100.0</data>
+      <data key="d3">L3</data>
+    </edge>
+    <edge source="Plaça de Sants" target="Sants Estació">
+      <data key="d2">74.0</data>
+      <data key="d3">L5</data>
+    </edge>
+    <edge source="Plaça del Centre" target="Sants Estació">
+      <data key="d2">71.5</data>
+      <data key="d3">L3</data>
+    </edge>
+    <edge source="Poblenou" target="Selva de Mar">
+      <data key="d2">74.5</data>
+      <data key="d3">L4</data>
+    </edge>
+    <edge source="Port Comercial | La Factoria" target="Zona Franca">
+      <data key="d2">92.0</data>
+      <data key="d3">L10S</data>
+    </edge>
+    <edge source="Rocafort" target="Urgell">
+      <data key="d2">57.0</data>
+      <data key="d3">L1</data>
+    </edge>
+    <edge source="Sagrada Família" target="Sant Pau | Dos de Maig">
+      <data key="d2">90.0</data>
+      <data key="d3">L5</data>
+    </edge>
+    <edge source="Sagrada Família" target="Verdaguer">
+      <data key="d2">76.0</data>
+      <data key="d3">L5</data>
+    </edge>
+    <edge source="Sant Andreu" target="Torras i Bages">
+      <data key="d2">70.0</data>
+      <data key="d3">L1</data>
+    </edge>
+    <edge source="Sant Antoni" target="Universitat">
+      <data key="d2">63.5</data>
+      <data key="d3">L2</data>
+    </edge>
+    <edge source="Santa Eulàlia" target="Torrassa">
+      <data key="d2">88.5</data>
+      <data key="d3">L1</data>
+    </edge>
+    <edge source="Sants Estació" target="Tarragona">
+      <data key="d2">69.5</data>
+      <data key="d3">L3</data>
+    </edge>
+    <edge source="Torras i Bages" target="Trinitat Vella">
+      <data key="d2">87.0</data>
+      <data key="d3">L1</data>
+    </edge>
+    <edge source="Trinitat Nova" target="Via Júlia">
+      <data key="d2">77.0</data>
+      <data key="d3">L4</data>
+    </edge>
+    <edge source="Universitat" target="Urgell">
+      <data key="d2">61.0</data>
+      <data key="d3">L1</data>
+    </edge>
+    <edge source="Vilapicina" target="Virrei Amat">
+      <data key="d2">77.0</data>
+      <data key="d3">L5</data>
+    </edge>
+  </graph>
+</graphml>
