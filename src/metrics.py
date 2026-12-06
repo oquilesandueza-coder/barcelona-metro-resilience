@@ -9,7 +9,7 @@ def load_graph(graph_path: str) -> nx.Graph:
         data["weight"] = float(data["weight"])
     for node, data in G.nodes(data=True):
         if "lat" not in data or "lon" not in data:
-            print(f"⚠️ Node without coordinates: {repr(node)}")
+            print(f"Node without coordinates: {repr(node)}")
             data["lat"] = 0.0
             data["lon"] = 0.0
         else:
